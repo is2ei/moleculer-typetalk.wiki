@@ -1,4 +1,5 @@
 - [Moleculer](https://moleculer.services/)
+- [Modules](https://moleculer.services/modules.html)
 
 | npm | Repository |
 |-----|------------|
