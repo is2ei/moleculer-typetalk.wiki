@@ -5,6 +5,7 @@
 - [coveralls - npm](https://www.npmjs.com/package/coveralls)
 - [eslint - npm](https://www.npmjs.com/package/eslint)
 - [jest - npm](https://www.npmjs.com/package/jest)
+- [nock - npm](https://www.npmjs.com/package/nock)
 
 | npm | Repository |
 |-----|------------|
