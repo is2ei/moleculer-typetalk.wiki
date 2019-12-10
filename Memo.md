@@ -4,6 +4,7 @@
 - [node-fetch - npm](https://www.npmjs.com/package/node-fetch)
 - [coveralls - npm](https://www.npmjs.com/package/coveralls)
 - [eslint - npm](https://www.npmjs.com/package/eslint)
+- [jest - npm](https://www.npmjs.com/package/jest)
 
 | npm | Repository |
 |-----|------------|
